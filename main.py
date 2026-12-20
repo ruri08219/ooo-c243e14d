@@ -50,13 +50,12 @@ import os
 import sys
 
 CANDIDATE_A = (
-    "Out of office until Monday, so your answers, before "
-    "you ask: no, yes, and slide 14. I've read the deck. "
-    "You haven't."
+    "Out of office until Monday. Answers, before you ask: "
+    "no, yes, and slide 14. I've read the deck. You haven't."
 )
 # Candidate A (SELECTED): the auto-reply pre-answers the
 # sender's actual email. One scene (a real away message,
-# "Out of office until Monday"), one specific detail (slide
+# "Out of office until Monday."), one specific detail (slide
 # 14, the exact place every coworker's question already
 # lives), one turn (the answers arrive before the questions
 # are even asked) and the punchline in the last words as a
@@ -68,7 +67,16 @@ CANDIDATE_A = (
 # are your answers early" so the turn lands on the sender's
 # own act of asking, and the two clipped verdict beats
 # ("I've read the deck. You haven't.") arrive as a surprise
-# instead of trailing off. 116 characters.
+# instead of trailing off. Submit-turn revision (criteria
+# 3, punchiness, and 1, OOO voice): the away message now
+# stands alone as its own first sentence ("Out of office
+# until Monday.") exactly as a real worker sets it, the
+# filler "so your" is cut so every remaining word earns
+# its place, and "Answers, before you ask:" fires the
+# turn one beat earlier -- the three answers (no, yes,
+# slide 14) then hit faster and the closing verdict
+# ("You haven't.") lands as the strongest final beat.
+# 108 characters.
 
 CANDIDATE_B = (
     "Out until Monday. Reply to this and you'll get this "
